@@ -1,0 +1,12 @@
+{
+  "tasks": {
+    "dev": "deno run -A --env src/main.ts",
+    "start": "deno run --allow-net --allow-env --allow-read src/main.ts"
+  },
+  "imports": {
+    "@supabase/supabase-js": "jsr:@supabase/supabase-js@2",
+    "grammy": "npm:grammy",
+    "googleapis": "npm:googleapis",
+    "sqlite": "jsr:@db/sqlite"
+  }
+}

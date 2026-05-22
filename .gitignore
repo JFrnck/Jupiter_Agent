@@ -1,0 +1,19 @@
+# Variables de entorno y secretos
+.env
+
+# Archivos de caché de Deno (si usas un vendor local)
+vendor/
+
+# Archivos de base de datos SQLite locales
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Credenciales de Google Cloud
+*.json
+!deno.json
+!deno.jsonc
+
+# Archivos generados temporalmente (PDFs, descargas)
+temp/
